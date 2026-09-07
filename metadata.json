@@ -1,0 +1,6 @@
+{
+  "name": "Neon Breakout",
+  "description": "經典霓虹打磚塊遊戲 - 具備發光視覺效果、動態反彈角度判定、碎磚粒子特效與流暢雙操作模式。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
